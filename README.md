@@ -8,10 +8,6 @@ themes alongside the rest of your tools.
 
 ### With Tinty
 
-This repository is private, so installing it requires read access and a GitHub
-SSH key. Tinty clones items with your own `git` binary, which uses your SSH key
-in the same way as a manual `git clone`.
-
 Add the following to `~/.config/tinted-theming/tinty/config.toml`:
 
 ```toml
